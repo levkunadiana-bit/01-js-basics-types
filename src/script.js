@@ -213,7 +213,7 @@ function applyCompoundOperators(num, addVal, multVal) {
  */
 function logGreeting(name) {
   // TODO: Implement function
-  console.log(" Hollo, " + name + "!");
+  console.log("Hello, " + name + "!");
 }
 
 module.exports = {
