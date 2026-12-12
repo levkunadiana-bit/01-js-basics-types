@@ -5,7 +5,7 @@
  */
 function getStringLength(str) {
   // TODO: Implement function
-  return str.legth;
+  return str.length;
 }
 
 /**
@@ -81,7 +81,7 @@ function getSubstring(str, start, end) {
  */
 function repeatString(str, count) {
   // TODO: Implement function
-  return str.repeat(times);
+  return str.repeat(count);
 }
 
 /**
@@ -92,7 +92,7 @@ function repeatString(str, count) {
  */
 function padStartWithAsterisk(str, targetLength) {
   // TODO: Implement function
-  return str.padStart(length, "*");
+  return str.padStart(targetLength, "*");
 }
 
 /**
@@ -203,7 +203,7 @@ function applyCompoundOperators(num, addVal, multVal) {
   let result = num;
   result += addVal;
   result *= multVal;
-  result result;
+  return result;
 }
 
 /**
@@ -213,7 +213,7 @@ function applyCompoundOperators(num, addVal, multVal) {
  */
 function logGreeting(name) {
   // TODO: Implement function
-  console.log(" hollo, " + name + "!");
+  console.log(" Hollo, " + name + "!");
 }
 
 module.exports = {
